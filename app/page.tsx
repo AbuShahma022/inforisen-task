@@ -5,6 +5,7 @@ import { FaqSection } from "@/components/faq-section"
 import GrowthPlatform from "@/components/GrowthPlatform"
 import Hero from "@/components/Hero"
 import HowItWorks from "@/components/HowItWorks"
+import { KeyFeatures } from "@/components/key-features"
 import Navbar from "@/components/navbar"
 import Payments from "@/components/Payments"
 import PlatformStats from "@/components/PlatformStats"
@@ -31,6 +32,7 @@ export default function Page() {
       <WhoCanBenefit />;
       <AffiliateCta />
       <WhyChooseUs />;
+       <KeyFeatures />;
       <FaqSection />;
     </main>
   )
