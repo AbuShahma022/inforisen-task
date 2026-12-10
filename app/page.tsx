@@ -1,3 +1,5 @@
+import AboutStory from "@/components/AboutStory"
+import Advantages from "@/components/Advantages"
 import GrowthPlatform from "@/components/GrowthPlatform"
 import Hero from "@/components/Hero"
 import HowItWorks from "@/components/HowItWorks"
@@ -6,7 +8,9 @@ import Payments from "@/components/Payments"
 import PlatformStats from "@/components/PlatformStats"
 import Services from "@/components/Services"
 
+
 import { Button } from "@/components/ui/button"
+import { Ad } from "lucide-react"
 
 export default function Page() {
   return (
@@ -18,6 +22,8 @@ export default function Page() {
       <Services />
       <HowItWorks />
       <Payments />
+      <AboutStory />
+      <Advantages />
     </main>
   )
 }
