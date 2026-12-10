@@ -63,11 +63,11 @@ export default function Navbar() {
             aria-label="Toggle theme"
             className="relative h-[32px] w-[62px] shrink-0 rounded-full bg-contain bg-center bg-no-repeat"
             style={{
-              backgroundImage: "url('/svg/minimal-30-inswall.svg')",
+              backgroundImage: "url('/images/svg/minimal-30-inswall.svg')",
             }}
           >
             <Image
-              src="/svg/Fill.svg"
+              src="/images/svg/Fill.svg"
               alt=""
               width={25}
               height={25}
@@ -152,11 +152,11 @@ export default function Navbar() {
                       className="relative h-8 w-[62px] rounded-full bg-contain bg-center bg-no-repeat"
                       style={{
                         backgroundImage:
-                          "url('/svg/minimal-30-inswall.svg')",
+                          "url('/images/svg/minimal-30-inswall.svg')",
                       }}
                     >
                       <Image
-                        src="/svg/Fill.svg"
+                        src="/images/svg/Fill.svg"
                         alt=""
                         width={25}
                         height={25}

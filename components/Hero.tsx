@@ -8,7 +8,7 @@ export default function Hero() {
     <section
       className="relative min-h-162.5 overflow-hidden bg-black bg-cover bg-center bg-no-repeat text-white"
       style={{
-        backgroundImage: "url('/svg/bg.svg')",
+        backgroundImage: "url('/images/svg/bg.svg')",
       }}
     >
       <div className="relative z-10 mx-auto grid min-h-162.5 max-w-360 items-center gap-12 px-6 py-20 lg:grid-cols-2 lg:px-12">
@@ -31,16 +31,16 @@ export default function Hero() {
           <span>Special Offer: Deposit $100 and get a 5% Bonus instantly.</span>
 
           <div className="mt-9 flex flex-wrap items-center gap-5">
-            <Button className="h-12 rounded-full bg-linear-to-b from-[#FF8A3D] to-[#FE6511] px-7 text-sm font-semibold text-white hover:opacity-90">
+            <Button className="h-12 rounded-2xl bg-linear-to-b from-[#FF8A3D] to-[#FE6511] px-7 text-sm font-semibold text-white hover:opacity-90">
               <Lock className="mr-2 size-4" />
               Sign In
             </Button>
 
             <Button
               variant="outline"
-              className="h-12 rounded-full border-white/30 bg-transparent px-7 text-sm font-semibold text-white hover:bg-white/10 hover:text-white"
+              className="h-12 rounded-2xl border-white/30 bg-transparent px-7 text-sm font-semibold text-white hover:bg-white/10 hover:text-white"
             >
-              Explore Services
+              Create An Account
             </Button>
           </div>
         </div>
