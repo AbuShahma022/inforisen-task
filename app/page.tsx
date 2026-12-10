@@ -2,6 +2,7 @@ import GrowthPlatform from "@/components/GrowthPlatform"
 import Hero from "@/components/Hero"
 import HowItWorks from "@/components/HowItWorks"
 import Navbar from "@/components/navbar"
+import Payments from "@/components/Payments"
 import PlatformStats from "@/components/PlatformStats"
 import Services from "@/components/Services"
 
@@ -16,6 +17,7 @@ export default function Page() {
       <PlatformStats />
       <Services />
       <HowItWorks />
+      <Payments />
     </main>
   )
 }
