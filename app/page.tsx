@@ -1,5 +1,6 @@
 import AboutStory from "@/components/AboutStory"
 import Advantages from "@/components/Advantages"
+import { AffiliateCta } from "@/components/affiliate-cta"
 import GrowthPlatform from "@/components/GrowthPlatform"
 import Hero from "@/components/Hero"
 import HowItWorks from "@/components/HowItWorks"
@@ -10,6 +11,7 @@ import Services from "@/components/Services"
 
 
 import { Button } from "@/components/ui/button"
+import { WhoCanBenefit } from "@/components/who-can-benefit"
 import { Ad } from "lucide-react"
 
 export default function Page() {
@@ -24,6 +26,8 @@ export default function Page() {
       <Payments />
       <AboutStory />
       <Advantages />
+      <WhoCanBenefit />;
+      <AffiliateCta />
     </main>
   )
 }

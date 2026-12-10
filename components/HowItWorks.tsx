@@ -56,7 +56,7 @@ export default function HowItWorks() {
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-1/4 mx-auto h-125 max-w-6xl bg-[url('/images/svg/world-dots.svg')] bg-contain bg-center bg-no-repeat opacity-25 [mask-image:radial-gradient(ellipse_at_center,black_25%,transparent_72%)]"
+        className="pointer-events-none absolute inset-x-0 top-1/4 mx-auto h-125 max-w-6xl bg-[url('/images/svg/world-dots.svg')] bg-contain bg-center bg-no-repeat opacity-25 mask-[radial-gradient(ellipse_at_center,black_25%,transparent_72%)]"
       />
 
       <div className="relative mx-auto max-w-360 px-6 lg:px-12">
@@ -72,7 +72,7 @@ export default function HowItWorks() {
             <Spark className="size-1.5 opacity-70" />
           </div>
 
-          <span className="mt-5 inline-flex items-center gap-2 rounded-sm border border-white/15 bg-white/[0.03] px-3 py-1 text-[10px] font-medium tracking-[0.2em] text-white/60 uppercase">
+          <span className="mt-5 inline-flex items-center gap-2 rounded-sm border border-white/15 bg-white/3 px-3 py-1 text-[10px] font-medium tracking-[0.2em] text-white/60 uppercase">
             <span className="size-1 rounded-full bg-[#FE751F]" />
             How does SMM Panel Work?
           </span>
