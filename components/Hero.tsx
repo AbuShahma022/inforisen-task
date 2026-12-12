@@ -48,7 +48,7 @@ export default function Hero() {
         {/* Right Illustration */}
         <div className="relative flex items-center justify-center">
           <Image
-            src="/images/Hero-image.png"
+            src="/images/Hero-Image.png"
             alt="Inforisen digital solutions illustration"
             width={700}
             height={600}
