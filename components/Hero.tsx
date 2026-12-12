@@ -50,8 +50,8 @@ export default function Hero() {
           <Image
             src="/images/Hero-image.png"
             alt="Inforisen digital solutions illustration"
-            width={700}
-            height={600}
+            width={600}
+            height={500}
             priority
             className="h-auto w-full max-w-162.5 object-contain"
           />
